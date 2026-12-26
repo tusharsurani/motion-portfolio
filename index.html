@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tushar Surani portfolio</title>
+<meta name="claude:search" content="One-page personal portfolio website for a data science student, Tushar Surani. You scroll through a giant letter T into a portrait made of dots, wipe a blueprint to reveal a classroom, take a product apart, spin a bottle, a spiral gallery and a photo tunnel, and drive a rickshaw into the sunset. Bold vermilion, navy, cobalt and marigold, with 3D motion throughout.">
+<meta name="description" content="Tushar K. Surani, computer science student specialising in data science, from Surat, Gujarat. Smart India Hackathon 2025 finalist.">
+<meta name="theme-color" content="#e23d2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e23d2e'/%3E%3Cpath d='M4 5h24v8H20.5v14h-9V13H4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<nav id="nav" aria-label="Sections">
+  <a class="me" href="#top">Tushar Surani</a>
+  <a href="#projects">Projects</a>
+  <a href="#stack">Skills</a>
+  <a href="#proof">Awards</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<!-- 10 Letter portal + 1 Particle scatter -->
+<section id="top" class="pin" style="--len:270">
+  <div class="stage">
+    <canvas id="dots" aria-hidden="true"></canvas>
+    <div class="copy" id="hero">
+      <h1>Tushar K. Surani</h1>
+      <p class="lead">I clean data, design databases and build machine learning projects in Python. Computer science student specialising in data science, from Surat, Gujarat, and a finalist at Smart India Hackathon 2025.</p>
+      <p class="acts"><a class="btn" href="#projects">See the projects</a><a class="btn line" href="#contact">Contact me</a></p>
+      <p class="aside"><b lang="gu">તુષાર</b> means frost, or fine mist. So this portrait is <span id="dotcount">90,000</span> grains of it. Blow through them with your <span id="blowwith">cursor</span>.</p>
+    </div>
+    <canvas id="cover" aria-hidden="true"></canvas>
+    <div id="covercopy" aria-hidden="true"><span class="big">ushar</span><span class="big">Surani</span></div>
+    <p id="coverhint" aria-hidden="true">Scroll to step inside the letter</p>
+  </div>
+</section>
+
+<!-- 2 Blueprint reveal -->
+<section id="blueprint">
+  <canvas id="room" aria-hidden="true"></canvas>
+  <canvas id="plan" aria-hidden="true"></canvas>
+  <div class="copy">
+    <h2>Wipe the blueprint, see the classroom</h2>
+    <p>For Smart India Hackathon 2025 I worked on an AI-powered smart classroom and timetable scheduling system. This is the kind of room it plans for.</p>
+    <p class="acts"><button class="btn" id="wipe" type="button">Wipe it all</button><button class="btn line" id="redraw" type="button">Redraw blueprint</button></p>
+  </div>
+  <p class="foot">Illustration, not a photo of the real system.</p>
+</section>
+
+<!-- 4 Exploded view -->
+<section id="engine" class="pin" style="--len:340">
+  <div class="stage">
+    <div class="copy">
+      <h2>Inside the scheduling engine</h2>
+      <p>Keep scrolling and it comes apart. Four layers turn a pile of rules into a timetable, then it snaps shut again.</p>
+    </div>
+    <svg id="leads" aria-hidden="true"></svg>
+    <ol id="layers"></ol>
+  </div>
+</section>
+
+<!-- 5 Jelly scroll -->
+<section id="projects">
+  <header>
+    <h2>Four projects, set in jelly</h2>
+    <p>Scroll fast and every card bends, text and all.</p>
+  </header>
+  <div id="cards"></div>
+</section>
+
+<!-- 7 Flavor spin -->
+<section id="stack" class="pin" style="--len:560">
+  <div class="stage">
+    <h2>What I build with, bottled</h2>
+    <div id="flavours"></div>
+    <div id="shelf" role="group" aria-label="Choose a skill set"></div>
+  </div>
+</section>
+
+<!-- 8 Photo tunnel -->
+<section id="tunnel" class="pin" style="--len:260">
+  <div class="stage">
+    <div class="copy">
+      <h2>Two years of work at warp speed</h2>
+      <p>Scroll faster, or press and hold.</p>
+      <p class="acts"><button class="btn" id="warp" type="button">Hold for warp</button></p>
+    </div>
+  </div>
+</section>
+
+<!-- 9 Spiral gallery -->
+<section id="proof">
+  <div class="stage" id="spiral"></div>
+  <div class="copy">
+    <h2>Finalist twice, certified four times</h2>
+    <p>Drag the spiral to spin it, or pick one to bring it round.</p>
+    <ul id="prooflist"></ul>
+  </div>
+</section>
+
+<!-- 6 Page road -->
+<section id="road" class="pin" style="--len:620">
+  <div class="stage"></div>
+  <div class="sr">
+    <h2>The road so far</h2>
+    <ol id="roadlist"></ol>
+  </div>
+</section>
+
+<!-- 3 Gravity page -->
+<section id="contact">
+  <div id="pit">
+    <h2 aria-label="Got messy data? Write to me."></h2>
+    <p class="fall" id="say">I am studying in Gujarat and happy to hear about data science and Python work.</p>
+    <div id="links"></div>
+    <div id="chips"></div>
+    <img class="fall" id="face" alt="Portrait of Tushar Surani" width="720" height="960">
+    <p class="fall" id="place">Surat, Gujarat, India</p>
+  </div>
+  <button class="btn" id="drop" type="button" aria-pressed="false">Turn on gravity</button>
+</section>
+
+</main>
+
+<script src="js/content.js"></script>
+<script src="js/photo.js"></script>
+<script src="js/engine.js"></script>
+<script src="vendor/three.js"></script>
+<script src="vendor/matter.js"></script>
+<script src="js/pictures.js"></script>
+<script src="js/portal.js"></script>
+<script src="js/blueprint.js"></script>
+<script src="js/exploded.js"></script>
+<script src="js/jelly.js"></script>
+<script src="js/flavours.js"></script>
+<script src="js/tunnel.js"></script>
+<script src="js/spiral.js"></script>
+<script src="js/road.js"></script>
+<script src="js/gravity.js"></script>
+<script src="js/start.js"></script>
+</body>
+</html>
